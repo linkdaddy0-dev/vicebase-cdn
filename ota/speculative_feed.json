@@ -1,7 +1,43 @@
 {
-  "lastUpdated": "2026-12-18T14:39:13Z",
+  "lastUpdated": "2026-12-19T13:49:31Z",
   "articleCount": 20,
   "articles": [
+    {
+      "id": "23dfacaad3728827b35c0788e462d0a9c385a7f252822b7dac0090afc7ee5ed9",
+      "title": "GTA 6 Players Are Getting Very Serious About Their Mafia Role-Playing",
+      "source": "GameSpot",
+      "sourceId": "gamespot",
+      "category": "News",
+      "publishedAt": "2026-12-18T17:11:37Z",
+      "description": "GTA 6 might be a low-key sequel to The Sims, because as many players have discovered, it's pretty easy to do a little role-playing in Vice City. From being a remorseless six-star criminal to pretending that you're the Punisher, all the tools you need to enjoy this third space are waiting to be di...",
+      "image": null,
+      "url": "https://www.gamespot.com/articles/gta-6-players-are-getting-very-serious-about-their-mafia-role-playing/",
+      "confidence": "high"
+    },
+    {
+      "id": "ed99183964617023b669a22fd33e558356f3c7e74ede2416b01568fa31887a37",
+      "title": "GTA 6: Gallivanter Baller ST-D vehicle location",
+      "source": "VGC",
+      "sourceId": "vgc",
+      "category": "News",
+      "publishedAt": "2026-12-18T14:55:53Z",
+      "description": "The best place to find the Gallivanter Baller ST-D in Grand Theft Auto 6",
+      "image": null,
+      "url": "https://www.videogameschronicle.com/guide/gta-6-gallivanter-baller-st-d-vehicle-location/",
+      "confidence": "high"
+    },
+    {
+      "id": "4ae3d4718655a683be77a8334f03c5626f7bf90dded859f8d017f1c8f31d7d3f",
+      "title": "GTA 5 Saw Sales Surge During GTA 6 Launch Month",
+      "source": "GameSpot",
+      "sourceId": "gamespot",
+      "category": "News",
+      "publishedAt": "2026-12-18T14:54:50Z",
+      "description": "Rockstar's GTA 6 was the biggest video game launch in US history and the No. 1 best-selling game in November 2026. The game's predecessor, GTA 5, also saw a sales spike in November, surging up the charts, possibly due to its lower price.\n\n\n\nGTA 5 rose from No. 18 in October 2026 to No. 9 in Novem...",
+      "image": null,
+      "url": "https://www.gamespot.com/articles/gta-5-saw-sales-surge-during-gta-6-launch-month/",
+      "confidence": "high"
+    },
     {
       "id": "a1a793ee430f1458dd659e1c84d9c43613af84a2e2ec79c8b4ce6063958dbc86",
       "title": "GTA 6: All 1010 Mural locations, secret mission walkthrough",
@@ -12,6 +48,18 @@
       "description": "How to start the 1010 Murals secret mission and find all murals in Grand Theft Auto 6",
       "image": null,
       "url": "https://www.videogameschronicle.com/guide/gta-6-all-1010-mural-locations-secret-mission-walkthrough/",
+      "confidence": "high"
+    },
+    {
+      "id": "56bcbfa7e84290abe59d03515c924a38baa78f795405db85f62f8c4e57c6d786",
+      "title": "'Competition Keeps You Sharp' — IO Interactive CEO Reacts to GTA 6's Game Awards Sweep",
+      "source": "IGN",
+      "sourceId": "ign",
+      "category": "News",
+      "publishedAt": "2026-12-18T14:00:00Z",
+      "description": "The CEO of IO Interactive shared his thoughts on GTA 6's sweep at The Game Awards and how high the bar for gaming has gotten after the reveal of 007: First Light's sequel.",
+      "image": "https://assets-prd.ignimgs.com/2026/10/28/jason-and-lucia-01-1793212840753.jpg?width=1280&amp;format=jpg&amp;auto=webp&amp;quality=80",
+      "url": "https://www.ign.com/articles/competition-keeps-you-sharp-io-interactive-ceo-reacts-to-gta-6s-game-awards-sweep",
       "confidence": "high"
     },
     {
@@ -39,6 +87,18 @@
       "confidence": "high"
     },
     {
+      "id": "4253678ac5344132e5fdab7a826a03bd41a2a9a971d243f3be48d5883d530c43",
+      "title": "GTA 5 Michael actor says GTA 6’s story is “much better” than his game",
+      "source": "Dexerto",
+      "sourceId": "dexerto_gta",
+      "category": "News",
+      "publishedAt": "2026-12-18T11:43:42Z",
+      "description": "GTA 5 star Ned Luke has hit back at a fan who claimed the game’s story is better than GTA 6’s, arguing that Rockstar’s latest has a much stronger narrative",
+      "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/18/GTA-5-Michael-actor-says-GTA-6s-story-is-much-better-than-his-game.jpg?width=1080&quality=75&format=auto",
+      "url": "https://www.dexerto.com/gta/gta-5-michael-actor-says-gta-6s-story-is-much-better-than-his-game-3437948/",
+      "confidence": "medium"
+    },
+    {
       "id": "ce7abe24303ddb55af017fdece5b3969373d03f1076ed7d836de8222934d2476",
       "title": "Grand Theft Auto 6 complete walkthrough hub",
       "source": "VGC",
@@ -60,18 +120,6 @@
       "description": "How to find and register one of the fastest cars in Grand Theft Auto 6, the Truffade Thrax",
       "image": null,
       "url": "https://www.videogameschronicle.com/guide/gta-6-fastest-car-truffade-thrax-vehicle-location/",
-      "confidence": "high"
-    },
-    {
-      "id": "69c316a1543c737ded3a035db4ed0db0ae298164269ab4d7e8db6f93a535e6d4",
-      "title": "GTA 6 New Fastest Car: Fathom FR36 vehicle location",
-      "source": "VGC",
-      "sourceId": "vgc",
-      "category": "News",
-      "publishedAt": "2026-12-18T11:39:15Z",
-      "description": "A new fastest car has been found in Grand Theft Auto 6, here's where to find the Fathom FR36",
-      "image": null,
-      "url": "https://www.videogameschronicle.com/guide/gta-6-fastest-car-fathom-fr36-vehicle-location/",
       "confidence": "high"
     },
     {
@@ -135,18 +183,6 @@
       "confidence": "high"
     },
     {
-      "id": "0ad51ffc4896e03ba78974d5735340379fb233ae4dbf57848c6e57ddf0da105b",
-      "title": "Witcher 4 Dev “In Awe” Of GTA 6, Won’t Try To Replicate It",
-      "source": "GameSpot",
-      "sourceId": "gamespot",
-      "category": "News",
-      "publishedAt": "2026-12-17T16:19:16Z",
-      "description": "The Witcher 4's narrative director is \"in awe\" of what Rockstar Games achieved with Grand Theft Auto 6, but don't expect CD Projekt Red to try to replicate the game's scope and scale completely. \n\n\n\nWeber told Bloomberg that, \"As a game developer, you're in awe of what they're able to pull off.\" ...",
-      "image": null,
-      "url": "https://www.gamespot.com/articles/witcher-4-dev-in-awe-of-gta-6-wont-try-to-replicate-it/",
-      "confidence": "high"
-    },
-    {
       "id": "f7f0ca4828278febc25d9d48be1efe5b89141aaeb4b85bf9f94dcf6dfd4249f8",
       "title": "GTA 6 Is Already the PS5's Best-Selling Game in USA",
       "source": "Push Square",
@@ -159,18 +195,6 @@
       "confidence": "medium"
     },
     {
-      "id": "caa800e8ed36030d8b146f3827ecd0ad8382ff55062c61de06f4ce98f44cbbcf",
-      "title": "China Outright Bans GTA 6 From Livestreaming Sites, But Players Are Still Finding Workarounds",
-      "source": "IGN",
-      "sourceId": "ign",
-      "category": "News",
-      "publishedAt": "2026-12-17T14:46:57Z",
-      "description": "China bans plenty of games, but players often find workarounds to get hold of them. Meanwhile, livestreaming banned games on services like Bilibili and Douyin generally aren’t policed. For GTA 6, this changed on December 12 when an outright ban on showing the game on streaming services kicked in.",
-      "image": "https://assets-prd.ignimgs.com/2026/11/23/gta-6-secret-blogroll-1795445757736.jpg?width=1280&amp;format=jpg&amp;auto=webp&amp;quality=80",
-      "url": "https://www.ign.com/articles/china-bans-gta-6-livestreaming",
-      "confidence": "high"
-    },
-    {
       "id": "5c27c02503dba876aa7c400f73ebcdb7db8104fc3f75b4c27fdb549a93687272",
       "title": "Surprising no one, GTA 6 had the biggest video game launch in US history - and it lifted up every other segment of the industry along with it, too",
       "source": "Eurogamer",
@@ -180,18 +204,6 @@
       "description": "Grand Theft Auto 6 was not only the best-selling video in the US in November 2026 - and the best-selling title released in 2026 altogether - it also broke industry records by claiming the biggest video game launch in US history, based on dollar sales. Read more",
       "image": "https://assetsio.gnwcdn.com/GTA-6-All-Points-Of-No-Return---Header.jpg?width=1200&amp;height=630&amp;fit=crop&amp;enable=upscale&amp;auto=webp",
       "url": "https://www.eurogamer.net/grand-theft-auto-6-biggest-launch-in-us-history-circana-november-report",
-      "confidence": "high"
-    },
-    {
-      "id": "473ba700ac22cc03de4ada95abb4056f54d2a50700dc18ea7e34dbbe3844c07d",
-      "title": "GTA 6 And Zelda Basically Carried The US Gaming Industry Through November",
-      "source": "GameSpot",
-      "sourceId": "gamespot",
-      "category": "News",
-      "publishedAt": "2026-12-17T14:00:00Z",
-      "description": "Grand Theft Auto 6 being the best-selling game of the year is news as surprising as finding out water is wet, but how big was it, exactly? According to new data from Circana's Mat Piscatella, GTA 6--and Nintendo's The Legend of Zelda: Ocarina of Time remake--effectively turned a flat year into a ...",
-      "image": null,
-      "url": "https://www.gamespot.com/articles/gta-6-and-zelda-basically-carried-the-us-gaming-industry-through-november/",
       "confidence": "high"
     },
     {
@@ -229,18 +241,6 @@
       "image": "https://insider-gaming.com/wp-content/uploads/2026/12/DreQuan_Priest_01-scaled.jpg",
       "url": "https://insider-gaming.com/gta-6-nsfw-real-dimez-song-out-now-true-lyrics-confirmed/",
       "confidence": "high"
-    },
-    {
-      "id": "affbd4a5ca35a2b06207da3562e2dd2b89a4198451d272bec882a5285892184e",
-      "title": "Tom Hardy’s GTA 6 obsession is reportedly delaying tv show’s filming",
-      "source": "Dexerto",
-      "sourceId": "dexerto_gta",
-      "category": "Rumor",
-      "publishedAt": "2026-12-17T10:19:32Z",
-      "description": "Tom Hardy’s love of Grand Theft Auto 6 is reportedly “holding up” filming for the new series of Mobland, as he apparently can’t put it down.",
-      "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/17/Tom-Hardys-GTA-6-obsession-is-reportedly-affecting-tv-shows-filming.jpg?width=1080&quality=75&format=auto",
-      "url": "https://www.dexerto.com/gta/tom-hardys-gta-6-obsession-is-reportedly-delaying-tv-shows-filming-3437597/",
-      "confidence": "medium"
     }
   ]
 }
