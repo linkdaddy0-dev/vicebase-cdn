@@ -1,7 +1,55 @@
 {
-  "lastUpdated": "2026-12-21T17:31:55Z",
+  "lastUpdated": "2026-12-22T15:31:28Z",
   "articleCount": 20,
   "articles": [
+    {
+      "id": "618298e9032236964a0f212e9b0b7099e1ba5e20cf716ab4b0fd373f7e7cd160",
+      "title": "GTA 6 actor adresses potential story DLC amid fan theories",
+      "source": "Dexerto",
+      "sourceId": "dexerto_gta",
+      "category": "News",
+      "publishedAt": "2026-12-22T11:36:59Z",
+      "description": "Ed Trucco, the actor who plays Ernesto in Grand Theft Auto 6, has hopes that Rockstar Games could revisit his and Raymond’s story with a DLC.",
+      "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/08/gta-6-realism-parts-never-made-it.jpg?width=1080&quality=75&format=auto",
+      "url": "https://www.dexerto.com/gta/gta-6-actor-adresses-potential-story-dlc-amid-fan-theories-3438743/",
+      "confidence": "medium"
+    },
+    {
+      "id": "b94acb1b0f6c9a1e5c74b4a2a0c0899925b8f1ef29c4cc240b694a755f24ef5f",
+      "title": "The GTA 6 Mapping Project Is Over, but for the People Behind It, the Work Has Only Just Begun",
+      "source": "IGN",
+      "sourceId": "ign",
+      "category": "News",
+      "publishedAt": "2026-12-22T10:53:51Z",
+      "description": "Now GTA 6 is out, what will the army of people who worked for years to piece together its map ahead of launch do next? We spoke to them to find out.",
+      "image": "https://assets-prd.ignimgs.com/2026/12/22/gtavi-55-1797936668395.jpg?width=1280&amp;format=jpg&amp;auto=webp&amp;quality=80",
+      "url": "https://www.ign.com/articles/the-gta-6-mapping-project-is-over-but-for-the-people-behind-it-the-work-has-only-just-begun",
+      "confidence": "high"
+    },
+    {
+      "id": "faa738cd09407dfa4a0ce984a4b1e4fe2addd161189fe76a093e4e8fcaeb7818",
+      "title": "The GTA 6 Spoiler Interview Pt. 2: Rockstar explains GTA 6’s ending, GTA 4 influences, and more",
+      "source": "VGC",
+      "sourceId": "vgc",
+      "category": "News",
+      "publishedAt": "2026-12-22T10:48:29Z",
+      "description": "Our hour-long chat with the Rockstar boss brings the curtain down on GTA 6",
+      "image": null,
+      "url": "https://www.videogameschronicle.com/features/rockstar-explains-gta-6-ending/",
+      "confidence": "high"
+    },
+    {
+      "id": "1be262db0b08edb99ae6f41c5d292fcb53b3280464c42ec6deac457f4c723298",
+      "title": "Where are you in GTA 6? Only a fraction of players have managed to finish the game, and most are apparently in Chapter 3",
+      "source": "Eurogamer",
+      "sourceId": "eurogamer",
+      "category": "News",
+      "publishedAt": "2026-12-22T09:55:40Z",
+      "description": "Grand Theft Auto 6 has been out for a little over a month, and seeing as it dominated playtime across PlayStation and Xbox, not to mention its record-breaking sales, we wanted to look at how many of those millions of players actually finished the game. Read more",
+      "image": "https://assetsio.gnwcdn.com/gta6-all-unique-weapons-locations-00.jpg?width=1200&amp;height=630&amp;fit=crop&amp;enable=upscale&amp;auto=webp",
+      "url": "https://www.eurogamer.net/grand-theft-auto-6-gta-6-completion-rate-main-story-achievements-trophies",
+      "confidence": "high"
+    },
     {
       "id": "4315d22fc762d8727bb618f3d687c5f12ce1a4d856861df51babd559ec19e1bc",
       "title": "GTA 6 Players Are In No Rush To Finish The Game, And The Numbers Prove It",
@@ -25,6 +73,18 @@
       "image": "https://insider-gaming.com/wp-content/uploads/2026/12/Vice_City_12-scaled.jpg",
       "url": "https://insider-gaming.com/gta-6-dlc-ernesto-raymond-interview-actor/",
       "confidence": "high"
+    },
+    {
+      "id": "a33915194643efa2179da54044f63df59dc23360d105537ce5a840575e0bfe45",
+      "title": "Baby Tomas is now playable in GTA 6 and it’s completely ridiculous",
+      "source": "Dexerto",
+      "sourceId": "dexerto_gta",
+      "category": "News",
+      "publishedAt": "2026-12-21T14:49:05Z",
+      "description": "A GTA 6 mod has turned Jason and Lucia’s son Tomas into a gun-wielding menace capable of stealing cars and robbing banks alongside his parents.",
+      "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/21/tomas-gta-6-gameplay-bank-robbing-baby.jpg?width=1080&quality=75&format=auto",
+      "url": "https://www.dexerto.com/gta/baby-tomas-is-now-playable-in-gta-6-and-its-completely-ridiculous-3438531/",
+      "confidence": "medium"
     },
     {
       "id": "078196ad43ea199b1df24f3a0cbcb2a86387950e943f0eba7bea827180cd08a0",
@@ -171,54 +231,6 @@
       "confidence": "high"
     },
     {
-      "id": "4253678ac5344132e5fdab7a826a03bd41a2a9a971d243f3be48d5883d530c43",
-      "title": "GTA 5 Michael actor says GTA 6’s story is “much better” than his game",
-      "source": "Dexerto",
-      "sourceId": "dexerto_gta",
-      "category": "News",
-      "publishedAt": "2026-12-18T11:43:42Z",
-      "description": "GTA 5 star Ned Luke has hit back at a fan who claimed the game’s story is better than GTA 6’s, arguing that Rockstar’s latest has a much stronger narrative",
-      "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/18/GTA-5-Michael-actor-says-GTA-6s-story-is-much-better-than-his-game.jpg?width=1080&quality=75&format=auto",
-      "url": "https://www.dexerto.com/gta/gta-5-michael-actor-says-gta-6s-story-is-much-better-than-his-game-3437948/",
-      "confidence": "medium"
-    },
-    {
-      "id": "ce7abe24303ddb55af017fdece5b3969373d03f1076ed7d836de8222934d2476",
-      "title": "Grand Theft Auto 6 complete walkthrough hub",
-      "source": "VGC",
-      "sourceId": "vgc",
-      "category": "News",
-      "publishedAt": "2026-12-18T11:42:06Z",
-      "description": "How to get started with GTA 6, secret mission walkthroughs, easter eggs, vehicle locations, and much more",
-      "image": null,
-      "url": "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
-      "confidence": "high"
-    },
-    {
-      "id": "ce63928d7102f4ceaded39aa88fb0478f57c3593f4169ac5054416e8636f96e0",
-      "title": "GTA 6 Exploit Lets You Permanently Register a Tank, Or Any Other Restricted Vehicle of Your Choice",
-      "source": "IGN",
-      "sourceId": "ign",
-      "category": "News",
-      "publishedAt": "2026-12-18T09:17:05Z",
-      "description": "GTA 6 accidentally gives players a brief window to register any vehicle they want, even a tank.",
-      "image": "https://assets-prd.ignimgs.com/2026/12/17/gta-6-car-1797505820480.jpg?width=1280&amp;format=jpg&amp;auto=webp&amp;quality=80",
-      "url": "https://www.ign.com/articles/gta-6-how-to-register-a-tank-forbidden-vehicles-exploit",
-      "confidence": "high"
-    },
-    {
-      "id": "0df7e3441d4412400567f7c49cfb7f89584b70319424b1119b507db9cd6bbcb5",
-      "title": "GTA 6 players may have figured out who Vicki had a baby with thanks to hidden clue",
-      "source": "Dexerto",
-      "sourceId": "dexerto_gta",
-      "category": "Leak",
-      "publishedAt": "2026-12-17T20:58:33Z",
-      "description": "GTA 6 players believe they may have uncovered the identity of Vicki’s daughter’s father after discovering a small hidden detail.",
-      "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/17/vicki-gta-6-loading-screen-art.jpg?width=1080&quality=75&format=auto",
-      "url": "https://www.dexerto.com/gta/gta-6-players-may-have-figured-out-who-vicki-had-a-baby-with-thanks-to-hidden-clue-3437860/",
-      "confidence": "medium"
-    },
-    {
       "id": "f7f0ca4828278febc25d9d48be1efe5b89141aaeb4b85bf9f94dcf6dfd4249f8",
       "title": "GTA 6 Is Already the PS5's Best-Selling Game in USA",
       "source": "Push Square",
@@ -229,18 +241,6 @@
       "image": "https://images.pushsquare.com/50781539e8fe4/small.jpg",
       "url": "https://www.pushsquare.com/news/2026/12/gta-6-is-already-the-ps5s-best-selling-game-in-usa",
       "confidence": "medium"
-    },
-    {
-      "id": "5c27c02503dba876aa7c400f73ebcdb7db8104fc3f75b4c27fdb549a93687272",
-      "title": "Surprising no one, GTA 6 had the biggest video game launch in US history - and it lifted up every other segment of the industry along with it, too",
-      "source": "Eurogamer",
-      "sourceId": "eurogamer",
-      "category": "News",
-      "publishedAt": "2026-12-17T14:00:00Z",
-      "description": "Grand Theft Auto 6 was not only the best-selling video in the US in November 2026 - and the best-selling title released in 2026 altogether - it also broke industry records by claiming the biggest video game launch in US history, based on dollar sales. Read more",
-      "image": "https://assetsio.gnwcdn.com/GTA-6-All-Points-Of-No-Return---Header.jpg?width=1200&amp;height=630&amp;fit=crop&amp;enable=upscale&amp;auto=webp",
-      "url": "https://www.eurogamer.net/grand-theft-auto-6-biggest-launch-in-us-history-circana-november-report",
-      "confidence": "high"
     }
   ]
 }
